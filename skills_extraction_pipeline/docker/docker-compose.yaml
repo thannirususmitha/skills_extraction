@@ -1,0 +1,49 @@
+# =============================================================================
+# Skills Extraction Pipeline - Docker Compose
+# =============================================================================
+# Usage:
+#   docker-compose -f docker/docker-compose.yaml up
+#   docker-compose -f docker/docker-compose.yaml up -d  (detached)
+# =============================================================================
+
+version: '3.8'
+
+services:
+  # ===========================================================================
+  # Main extraction service
+  # ===========================================================================
+  skills-extraction:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: skills-extraction
+    volumes:
+      - ../data:/app/data
+      - ../configs:/app/configs:ro
+      - ../logs:/app/logs
+    environment:
+      - LOG_LEVEL=INFO
+      - LOG_FORMAT=json
+    command: ["run", "--config", "configs/config.yaml"]
+    restart: unless-stopped
+
+  # ===========================================================================
+  # Development service with live reload
+  # ===========================================================================
+  skills-extraction-dev:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.dev
+    container_name: skills-extraction-dev
+    volumes:
+      - ../:/app
+    environment:
+      - LOG_LEVEL=DEBUG
+      - LOG_FORMAT=console
+    command: ["run", "--config", "configs/config.dev.yaml", "--verbose"]
+    profiles:
+      - dev
+
+networks:
+  default:
+    name: skills-extraction-network

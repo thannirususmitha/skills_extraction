@@ -1,0 +1,47 @@
+# ============================================================================
+# Skills Extraction Pipeline - Development Configuration
+# ============================================================================
+# Use this for local development and testing
+# Overrides: Limited records, verbose logging, no file output
+# ============================================================================
+
+input:
+  file_path: "data/01_raw/job_descriptions.csv"
+  text_column: "jd"
+  id_column: "job_id"
+  encoding: "utf-8"
+
+output:
+  file_path: "data/03_processed/extracted_skills_dev.csv"
+  format: "csv"
+  include_skill_count: true
+  skills_format: "comma"
+
+extraction:
+  extract_technical: true
+  extract_soft_skills: true
+  skills_dictionary: "configs/skills_dictionary.yaml"
+  custom_skills_file: null
+  min_skill_length: 2
+  case_sensitive: false
+
+processing:
+  # Limit to 100 records for quick testing
+  limit: 100
+  batch_size: 50
+  skip_empty: true
+  show_progress: true
+  n_workers: 1
+
+logging:
+  # Verbose logging for development
+  level: "DEBUG"
+  format: "console"
+  file: null  # Console only
+  log_failures: true
+  failures_file: "logs/failed_records_dev.csv"
+
+reporting:
+  generate_summary: true
+  top_n_skills: 10
+  generate_charts: false

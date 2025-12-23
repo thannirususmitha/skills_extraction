@@ -1,0 +1,614 @@
+# ============================================================================
+# Skills Extraction Pipeline - Skills Dictionary
+# ============================================================================
+#
+# This file contains all skills that the pipeline will search for.
+# You can add custom skills or modify existing ones.
+#
+# Structure:
+#   - technical_skills: Programming languages, frameworks, tools, etc.
+#   - soft_skills: Interpersonal and professional skills
+#   - aliases: Maps variations to canonical skill names
+#
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# TECHNICAL SKILLS
+# ----------------------------------------------------------------------------
+technical_skills:
+  # Programming Languages
+  programming_languages:
+    - Python
+    - Java
+    - JavaScript
+    - TypeScript
+    - C++
+    - C#
+    - C
+    - Ruby
+    - Go
+    - Golang
+    - Rust
+    - Swift
+    - Kotlin
+    - Scala
+    - PHP
+    - Perl
+    - R
+    - MATLAB
+    - Julia
+    - Haskell
+    - Lua
+    - Dart
+    - Groovy
+    - Shell
+    - Bash
+    - PowerShell
+    - VBA
+    - COBOL
+    - Fortran
+    - Assembly
+    - Solidity
+
+  # Web Frameworks & Libraries
+  web_frameworks:
+    - React
+    - Angular
+    - Vue
+    - Vue.js
+    - Node.js
+    - Express
+    - Express.js
+    - Django
+    - Flask
+    - FastAPI
+    - Spring
+    - Spring Boot
+    - ASP.NET
+    - .NET
+    - .NET Core
+    - Ruby on Rails
+    - Rails
+    - Laravel
+    - Symfony
+    - Next.js
+    - Nuxt.js
+    - Svelte
+    - Ember
+    - Backbone
+    - jQuery
+    - Bootstrap
+    - Tailwind
+    - Tailwind CSS
+    - Material UI
+    - Redux
+    - GraphQL
+    - REST
+    - RESTful
+
+  # Data & ML Frameworks
+  data_ml:
+    - TensorFlow
+    - PyTorch
+    - Keras
+    - Scikit-learn
+    - Pandas
+    - NumPy
+    - SciPy
+    - Matplotlib
+    - Seaborn
+    - Plotly
+    - Apache Spark
+    - Spark
+    - PySpark
+    - Hadoop
+    - Hive
+    - Pig
+    - Kafka
+    - Airflow
+    - Apache Airflow
+    - MLflow
+    - Kubeflow
+    - NLTK
+    - spaCy
+    - OpenCV
+    - Hugging Face
+    - XGBoost
+    - LightGBM
+    - CatBoost
+    - Dask
+    - Ray
+    - JAX
+
+  # Databases
+  databases:
+    - SQL
+    - MySQL
+    - PostgreSQL
+    - SQLite
+    - Oracle
+    - SQL Server
+    - MongoDB
+    - Cassandra
+    - Redis
+    - Elasticsearch
+    - DynamoDB
+    - Firebase
+    - Firestore
+    - Neo4j
+    - MariaDB
+    - CouchDB
+    - InfluxDB
+    - TimescaleDB
+    - Snowflake
+    - BigQuery
+    - Redshift
+    - Databricks
+    - Delta Lake
+    - Presto
+    - Trino
+    - dbt
+
+  # Cloud Platforms
+  cloud:
+    - AWS
+    - Amazon Web Services
+    - Azure
+    - Microsoft Azure
+    - GCP
+    - Google Cloud
+    - Google Cloud Platform
+    - IBM Cloud
+    - Oracle Cloud
+    - Alibaba Cloud
+    - DigitalOcean
+    - Heroku
+    - Vercel
+    - Netlify
+    - Cloudflare
+
+  # Cloud Services (AWS)
+  aws_services:
+    - EC2
+    - S3
+    - Lambda
+    - RDS
+    - DynamoDB
+    - SQS
+    - SNS
+    - CloudFormation
+    - CloudWatch
+    - ECS
+    - EKS
+    - Fargate
+    - SageMaker
+    - Glue
+    - Athena
+    - EMR
+    - Kinesis
+    - Step Functions
+    - API Gateway
+    - Cognito
+    - IAM
+
+  # DevOps & Infrastructure
+  devops:
+    - Docker
+    - Kubernetes
+    - K8s
+    - Terraform
+    - Ansible
+    - Puppet
+    - Chef
+    - Jenkins
+    - CircleCI
+    - Travis CI
+    - GitHub Actions
+    - GitLab CI
+    - ArgoCD
+    - Helm
+    - Prometheus
+    - Grafana
+    - ELK Stack
+    - Elasticsearch
+    - Logstash
+    - Kibana
+    - Splunk
+    - Datadog
+    - New Relic
+    - PagerDuty
+    - Nginx
+    - Apache
+    - Istio
+    - Consul
+    - Vault
+
+  # Version Control
+  version_control:
+    - Git
+    - GitHub
+    - GitLab
+    - Bitbucket
+    - SVN
+    - Subversion
+    - Mercurial
+
+  # Data Visualization & BI
+  visualization_bi:
+    - Tableau
+    - Power BI
+    - Looker
+    - Qlik
+    - QlikView
+    - Qlik Sense
+    - Metabase
+    - Superset
+    - Apache Superset
+    - D3.js
+    - D3
+    - Highcharts
+    - Chart.js
+    - Google Data Studio
+    - Sisense
+
+  # Testing
+  testing:
+    - Jest
+    - Mocha
+    - Chai
+    - Cypress
+    - Selenium
+    - Puppeteer
+    - Playwright
+    - JUnit
+    - TestNG
+    - pytest
+    - unittest
+    - RSpec
+    - Jasmine
+    - Karma
+    - Enzyme
+    - React Testing Library
+    - Postman
+    - SoapUI
+    - LoadRunner
+    - JMeter
+
+  # Mobile Development
+  mobile:
+    - React Native
+    - Flutter
+    - Xamarin
+    - Ionic
+    - SwiftUI
+    - UIKit
+    - Android SDK
+    - iOS SDK
+    - Objective-C
+    - Cordova
+    - PhoneGap
+
+  # Tools & Productivity
+  tools:
+    - Excel
+    - Microsoft Excel
+    - Google Sheets
+    - JIRA
+    - Confluence
+    - Trello
+    - Asana
+    - Monday
+    - Notion
+    - Slack
+    - Microsoft Teams
+    - Zoom
+    - VS Code
+    - Visual Studio
+    - IntelliJ
+    - PyCharm
+    - Eclipse
+    - Vim
+    - Emacs
+    - Sublime Text
+    - Postman
+    - Figma
+    - Sketch
+    - Adobe XD
+    - Photoshop
+    - Illustrator
+
+  # Concepts & Methodologies
+  concepts:
+    - Machine Learning
+    - Deep Learning
+    - Natural Language Processing
+    - NLP
+    - Computer Vision
+    - Data Science
+    - Data Engineering
+    - Data Analytics
+    - Business Intelligence
+    - ETL
+    - ELT
+    - Data Warehousing
+    - Data Modeling
+    - Data Mining
+    - Big Data
+    - Artificial Intelligence
+    - AI
+    - Neural Networks
+    - Reinforcement Learning
+    - Supervised Learning
+    - Unsupervised Learning
+    - Feature Engineering
+    - A/B Testing
+    - Statistical Analysis
+    - Predictive Modeling
+    - Time Series
+    - Regression
+    - Classification
+    - Clustering
+    - Dimensionality Reduction
+    - API Development
+    - Microservices
+    - Serverless
+    - CI/CD
+    - Continuous Integration
+    - Continuous Deployment
+    - DevOps
+    - MLOps
+    - DataOps
+    - Agile
+    - Scrum
+    - Kanban
+    - Lean
+    - Waterfall
+    - Object-Oriented Programming
+    - OOP
+    - Functional Programming
+    - Test-Driven Development
+    - TDD
+    - Behavior-Driven Development
+    - BDD
+    - Domain-Driven Design
+    - DDD
+    - Design Patterns
+    - SOLID Principles
+    - Clean Code
+    - Clean Architecture
+    - System Design
+    - Distributed Systems
+    - High Availability
+    - Scalability
+    - Performance Optimization
+    - Security
+    - Cybersecurity
+    - Encryption
+    - OAuth
+    - JWT
+    - SSO
+    - SAML
+    - LDAP
+    - Active Directory
+    - Linux
+    - Unix
+    - Windows Server
+    - Networking
+    - TCP/IP
+    - DNS
+    - HTTP
+    - HTTPS
+    - WebSocket
+    - gRPC
+    - Protocol Buffers
+    - Message Queue
+    - Pub/Sub
+    - Event-Driven Architecture
+    - CQRS
+    - Event Sourcing
+    - Blockchain
+    - Web3
+    - Smart Contracts
+    - Cryptocurrency
+    - NFT
+
+# ----------------------------------------------------------------------------
+# SOFT SKILLS
+# ----------------------------------------------------------------------------
+soft_skills:
+  - Communication
+  - Written Communication
+  - Verbal Communication
+  - Presentation Skills
+  - Public Speaking
+  - Leadership
+  - Team Leadership
+  - Management
+  - Project Management
+  - Program Management
+  - Product Management
+  - People Management
+  - Stakeholder Management
+  - Problem Solving
+  - Problem-Solving
+  - Critical Thinking
+  - Analytical Thinking
+  - Strategic Thinking
+  - Decision Making
+  - Teamwork
+  - Collaboration
+  - Cross-functional Collaboration
+  - Interpersonal Skills
+  - Relationship Building
+  - Networking
+  - Mentoring
+  - Coaching
+  - Training
+  - Time Management
+  - Prioritization
+  - Organization
+  - Organizational Skills
+  - Planning
+  - Multitasking
+  - Attention to Detail
+  - Detail-Oriented
+  - Accuracy
+  - Quality Assurance
+  - Adaptability
+  - Flexibility
+  - Resilience
+  - Stress Management
+  - Creativity
+  - Innovation
+  - Initiative
+  - Self-Motivated
+  - Self-Starter
+  - Proactive
+  - Autonomy
+  - Independence
+  - Accountability
+  - Responsibility
+  - Ownership
+  - Reliability
+  - Dependability
+  - Work Ethic
+  - Professionalism
+  - Integrity
+  - Ethics
+  - Emotional Intelligence
+  - Empathy
+  - Conflict Resolution
+  - Negotiation
+  - Persuasion
+  - Influence
+  - Customer Service
+  - Client Relations
+  - Customer Focus
+  - User Focus
+  - Business Acumen
+  - Commercial Awareness
+  - Industry Knowledge
+  - Domain Expertise
+  - Continuous Learning
+  - Growth Mindset
+  - Curiosity
+  - Research
+  - Documentation
+  - Technical Writing
+  - Report Writing
+  - Data Storytelling
+  - Visualization Skills
+
+# ----------------------------------------------------------------------------
+# SKILL ALIASES
+# Maps variations/abbreviations to canonical skill names
+# ----------------------------------------------------------------------------
+aliases:
+  # Programming Languages
+  "js": "JavaScript"
+  "ts": "TypeScript"
+  "py": "Python"
+  "rb": "Ruby"
+  "cpp": "C++"
+  "c++": "C++"
+  "csharp": "C#"
+  "c#": "C#"
+  "golang": "Go"
+  
+  # Frameworks & Libraries
+  "react.js": "React"
+  "reactjs": "React"
+  "vue.js": "Vue"
+  "vuejs": "Vue"
+  "node": "Node.js"
+  "nodejs": "Node.js"
+  "express.js": "Express"
+  "expressjs": "Express"
+  "next": "Next.js"
+  "nextjs": "Next.js"
+  "nuxt": "Nuxt.js"
+  "nuxtjs": "Nuxt.js"
+  "springboot": "Spring Boot"
+  "dotnet": ".NET"
+  "dot net": ".NET"
+  "asp.net": "ASP.NET"
+  "aspnet": "ASP.NET"
+  "ror": "Ruby on Rails"
+  "tailwindcss": "Tailwind CSS"
+  
+  # Data & ML
+  "sklearn": "Scikit-learn"
+  "scikit learn": "Scikit-learn"
+  "tf": "TensorFlow"
+  "tensorflow2": "TensorFlow"
+  "np": "NumPy"
+  "pd": "Pandas"
+  "plt": "Matplotlib"
+  "sns": "Seaborn"
+  "cv2": "OpenCV"
+  "opencv": "OpenCV"
+  "huggingface": "Hugging Face"
+  "hf": "Hugging Face"
+  
+  # Databases
+  "postgres": "PostgreSQL"
+  "psql": "PostgreSQL"
+  "mysql": "MySQL"
+  "mssql": "SQL Server"
+  "ms sql": "SQL Server"
+  "microsoft sql server": "SQL Server"
+  "mongo": "MongoDB"
+  "es": "Elasticsearch"
+  "elastic": "Elasticsearch"
+  
+  # Cloud
+  "amazon web services": "AWS"
+  "amazon": "AWS"
+  "microsoft azure": "Azure"
+  "ms azure": "Azure"
+  "google cloud": "GCP"
+  "google cloud platform": "GCP"
+  "gcloud": "GCP"
+  
+  # DevOps
+  "k8s": "Kubernetes"
+  "kube": "Kubernetes"
+  "tf": "Terraform"
+  "gh actions": "GitHub Actions"
+  "gitlab ci/cd": "GitLab CI"
+  "circle ci": "CircleCI"
+  "travis": "Travis CI"
+  
+  # Concepts
+  "ml": "Machine Learning"
+  "dl": "Deep Learning"
+  "nlp": "Natural Language Processing"
+  "cv": "Computer Vision"
+  "ai": "Artificial Intelligence"
+  "ds": "Data Science"
+  "de": "Data Engineering"
+  "bi": "Business Intelligence"
+  "ci/cd": "CI/CD"
+  "ci cd": "CI/CD"
+  "devops": "DevOps"
+  "mlops": "MLOps"
+  "dataops": "DataOps"
+  "oop": "Object-Oriented Programming"
+  "tdd": "Test-Driven Development"
+  "bdd": "Behavior-Driven Development"
+  "ddd": "Domain-Driven Design"
+  
+  # Tools
+  "vscode": "VS Code"
+  "visual studio code": "VS Code"
+  "intellij idea": "IntelliJ"
+  "ms excel": "Excel"
+  "microsoft excel": "Excel"
+  "gsheets": "Google Sheets"
+  "google sheet": "Google Sheets"
+  
+  # Soft Skills
+  "problem solving": "Problem-Solving"
+  "detail oriented": "Detail-Oriented"
+  "self motivated": "Self-Motivated"
+  "self starter": "Self-Starter"

@@ -1,0 +1,111 @@
+# ============================================================================
+# Skills Extraction Pipeline - Main Configuration
+# ============================================================================
+# This is the main configuration file for production use.
+# For development, use config.dev.yaml
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# INPUT SETTINGS
+# ----------------------------------------------------------------------------
+input:
+  # Path to input file (relative to project root)
+  file_path: C:\Users\thann\Downloads\skills_extraction\skills_extraction_pipeline\data\01_raw\job_descriptions.csv
+
+  # Column containing job description text (REQUIRED)
+  text_column: "jd"
+
+  # Column containing unique identifiers (optional, null for auto-generated)
+  id_column: "job_id"
+
+  # File encoding
+  encoding: "utf-8"
+
+# ----------------------------------------------------------------------------
+# OUTPUT SETTINGS
+# ----------------------------------------------------------------------------
+output:
+  # Path for output file
+  file_path: "data/03_processed/extracted_skills.csv"
+
+  # Output format: "csv" or "json"
+  format: "csv"
+
+  # Include skill count per record
+  include_skill_count: true
+
+  # Skills list format: "comma" or "json"
+  # comma: "Python, SQL, AWS"
+  # json: ["Python", "SQL", "AWS"]
+  skills_format: "comma"
+
+# ----------------------------------------------------------------------------
+# EXTRACTION SETTINGS
+# ----------------------------------------------------------------------------
+extraction:
+  # Extract technical skills (programming, frameworks, tools)
+  extract_technical: true
+
+  # Extract soft skills (communication, leadership, etc.)
+  extract_soft_skills: true
+
+  # Path to skills dictionary (relative to project root)
+  skills_dictionary: "configs/skills_dictionary.yaml"
+
+  # Path to custom skills file (optional, merged with main dictionary)
+  custom_skills_file: null
+
+  # Minimum skill word length to consider
+  min_skill_length: 2
+
+  # Case-sensitive matching (recommended: false)
+  case_sensitive: false
+
+# ----------------------------------------------------------------------------
+# PROCESSING SETTINGS
+# ----------------------------------------------------------------------------
+processing:
+  # Number of records to process (null = all)
+  limit: null
+
+  # Batch size for processing
+  batch_size: 1000
+
+  # Skip rows with empty/null job descriptions
+  skip_empty: true
+
+  # Show progress bar during processing
+  show_progress: true
+
+  # Number of parallel workers (null = auto)
+  n_workers: null
+
+# ----------------------------------------------------------------------------
+# LOGGING SETTINGS
+# ----------------------------------------------------------------------------
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: "INFO"
+
+  # Log format: "console" or "json"
+  format: "console"
+
+  # Log to file (null = console only)
+  file: "logs/pipeline.log"
+
+  # Log failed records to separate file
+  log_failures: true
+  failures_file: "logs/failed_records.csv"
+
+# ----------------------------------------------------------------------------
+# REPORTING SETTINGS
+# ----------------------------------------------------------------------------
+reporting:
+  # Generate summary report
+  generate_summary: true
+
+  # Top N skills to include in report
+  top_n_skills: 20
+
+  # Generate visualizations
+  generate_charts: false
